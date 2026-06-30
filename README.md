@@ -2,11 +2,11 @@
 
 Welcome to the **Safety Kit Graduation Project**! This project is an advanced, embedded AI-powered safety monitoring system built for the **STM32F746G-Discovery (Cortex-M7)** board. The system leverages on-device Machine Learning (TinyML) to provide real-time, proactive safety alerts across four distinct environmental and physical domains: Temperature, Motion (Fall Detection), Vision (Person Detection), and Audio (Keyword/Alarm Spotting).
 
-## 🚀 Project Overview
+## Project Overview
 
 The Safety Kit is composed of four independent modules that run on the STM32 MCU. It utilizes a combination of **TensorFlow Lite for Microcontrollers (TFLite Micro)**, **CMSIS-DSP**, and custom pure-C ML inference engines to process sensor data locally without needing a cloud connection. Some modules are paired with Python-based PC dashboards for real-time telemetry, cross-verification, and logging over a high-speed UART connection.
 
-### 🧠 Core Modules
+### Core Modules
 
 #### 1. Temperature Module (Proactive Anomaly Detection)
 - **Sensor:** HTS221 (I2C) Temperature/Humidity sensor.
@@ -32,14 +32,14 @@ The Safety Kit is composed of four independent modules that run on the STM32 MCU
 - **Functionality:** Captures 1-second audio buffers. Extracts 13 MFCCs (Mel-Frequency Cepstral Coefficients) over 30 frames using a custom pipeline powered by CMSIS-DSP. Runs inference to detect specific safety-related alarm sounds.
 - **Alert:** Triggers a 5-second LED alarm if the alarm confidence threshold is met.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **Hardware:** STM32F746G-Discovery (Cortex-M7), BNO055 IMU, OV5640 Camera
 - **Embedded Software:** C/C++, STM32 HAL, CMSIS-DSP, TensorFlow Lite for Microcontrollers (TFLM)
 - **PC Software (Dashboards):** Python, `pyserial`, `numpy`, `scikit-learn`
 - **Machine Learning Training:** TensorFlow/Keras, Scikit-learn, `sklearn2c`
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 📦 Safety-Kit-graduation-project
@@ -49,9 +49,9 @@ The Safety Kit is composed of four independent modules that run on the STM32 MCU
  ┗ 📂 temperature         # Temp prediction firmware, dataset, and PC dashboard
 ```
 
-## ⚙️ Communication Protocol
+## Communication Protocol
 
 The PC dashboards (for the Temperature and Accelerometer modules) communicate with the STM32 board via a high-speed UART connection at **2,000,000 baud** (2 Mbps). A custom binary packet protocol is implemented in both C (`lib_serial.c`) and Python (`py_serial.py`) to transmit features, predictions, and telemetry reliably.
 
-## 👥 Team
+## Team
 Embedded Intelligence Team
