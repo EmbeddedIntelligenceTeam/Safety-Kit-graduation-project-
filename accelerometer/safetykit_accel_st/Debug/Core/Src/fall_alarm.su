@@ -1,0 +1,3 @@
+../Core/Src/fall_alarm.c:15:6:FALL_Init	32	static
+../Core/Src/fall_alarm.c:32:13:FALL_Evaluate	16	static
+../Core/Src/fall_alarm.c:55:6:FALL_UpdateLED	8	static
