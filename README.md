@@ -54,4 +54,8 @@ The Safety Kit is composed of four independent modules that run on the STM32 MCU
 The PC dashboards (for the Temperature and Accelerometer modules) communicate with the STM32 board via a high-speed UART connection at **2,000,000 baud** (2 Mbps). A custom binary packet protocol is implemented in both C (`lib_serial.c`) and Python (`py_serial.py`) to transmit features, predictions, and telemetry reliably.
 
 ## Team
-Embedded Intelligence Team
+
+- **Taner Kahyaoğlu** ([@tnrkhy](https://github.com/tnrkhy))
+- **Yusuf Zivaroğlu** ([@yusufzvr](https://github.com/yusufzvr))
+
+Both members worked jointly on all four modules, from model training to firmware integration.
